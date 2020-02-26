@@ -1,2 +1,2 @@
-********East St. Louis Group ********
+## East St. Louis Group 
 
