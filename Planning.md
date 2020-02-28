@@ -1,5 +1,5 @@
 This project mainly focuses on pumping activities and its effect on the groundwater table in the American Bottom region.
-* Data to be collected
+* Data to be collected  
 We would like to compare the situation between a heavily industrial period and a more recent period. The following data are going to be collected for these two periods.
 1. Well locations in the study site (include longitude, latitude, and topography)
 2. Well pumpage concentration
