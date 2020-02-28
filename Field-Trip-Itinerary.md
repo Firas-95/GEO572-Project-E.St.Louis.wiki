@@ -1,5 +1,5 @@
 the trip to E. St. Louis will take a place on Friday Feb, 28. The itinerary for the trip in details is described below;
-Time        Activity
+\nTime        Activity
 06:50 am :  Leave Urbana-Champaign from NHB located on W. Green Street.
 10:00 am :  Arrive at E. St. Louis first location at Monks Mound.
 10:30 am :  Leave Monks Mound.  
