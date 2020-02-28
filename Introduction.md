@@ -10,7 +10,7 @@ According to Bruin and Smith (1953), the estimated average total pumpage of grou
   
   ![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/master/Snipaste_2020-02-27_20-56-13.png?raw=true)
   
-The figure above is the result of the investigation launched by Bruin and Smith (1953). In the central and southern areas,  the water level contours indicate a general movement of groundwater from the bluffs toward the centers of pumpage. Two major cones of depression are noted in Granite City and Monsanto where the water levels have been lowered sufficiently to allow water to flow from the direction of the river toward areas of highly-concentrated pumpage.**The pumpage in the area has caused the groundwater levels near the river to be lower than the river stages along most of the river front.** 
+The figure above is the result of the investigation launched by Bruin and Smith (1953). In the central and southern areas,  the water level contours indicate a general movement of groundwater from the bluffs toward the centers of pumpage. Two major cones of depression are noted in Granite City and Monsanto where the water levels have been lowered sufficiently to allow water to flow from the direction of the river toward areas of highly-concentrated pumpage. **The pumpage in the area has caused the groundwater levels near the river to be lower than the river stages along most of the river front.** 
  
 * Group Members:
 1. Mohammed Alshehri (msa10)
