@@ -2,7 +2,6 @@
 # Site information
 The American Bottom is the flood plain of the Mississippi River in this region. The river has meandered over its flood plain between the upland bluffs, which form the flood plain boundaries, prior to the establishment of the present channel. The American Bottom is not perfectly flat; many slight irregularities occur. In general, the land surface lies between the elevations of 400 and 445 feet above mean sea level. The land generally slopes from north to south and from the bluffs toward the river. The depth to bedrock ranges from about 100 to 120 feet. The average annual precipitation in the American Bottom is about 38 inches. The wettest months are usually April, May, and June.  
   
-# Investigation in the 1950s
 ![Climate in Sauget, a village in the study site (Climate-data.org)](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/master/climate-graph-sauget.png?raw=true)  
  
 # Investigation in the 1950s 
