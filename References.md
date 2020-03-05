@@ -4,4 +4,6 @@ Bruin, J., & Smith, H. F. (1953). _Preliminary Investigation of Groundwater Reso
   
 Climate-Data.org.  SNOQUALMIE CLIMATE.  Retrieved from https://en.climate-data.org/north-america/united-states-of-america/illinois/sauget-126232/  
   
-United States Environmental Protection Agency (2018). _What is Superfund?_. Retrieved from https://www.epa.gov/superfund/what-superfund
+United States Environmental Protection Agency (2018). _What is Superfund?_. Retrieved from https://www.epa.gov/superfund/what-superfund  
+  
+United States Fish and Wildlife Service (2020). _Natural Resources Damage Assessment and Restoration: Sauget, Illinois Industrial Corridor Sites, St. Clair County_. Retrieved from https://www.fws.gov/midwest/es/ec/nrda/Sauget/index.html
