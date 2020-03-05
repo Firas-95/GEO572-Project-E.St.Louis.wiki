@@ -16,6 +16,12 @@ Potentiometric Surface is an imaginary surface representing the static head of g
 
 ![image](https://user-images.githubusercontent.com/60366745/75944591-b6333480-5e5d-11ea-9479-854a99eca72b.png)
 
+
+
+## Water Level Fluctuation
+Prior to the settlement of the East St. Louis area, the water table was very near the surface and shallow lakes, ponds, swamps, and poorly drained areas were widespread. Development of the East St. Louis area led to the construction of levees and drainage ditches and subsequent changes in ground-water levels. Bruin and Smith (1953) estimated that these developments caused lowering of ground-water levels by 2 to 12 feet. In addition, industrial and urban expansion and the subsequent use of large quantities of ground water has lowered water levels appreciably in the Alton, Wood River, Granite City, National City, East St. Louis, and Monsanto areas. Lowering of water levels caused by large withdrawals of ground water has also been experienced in the Poag, Caseyville, Glen Carbon, Troy, and Fairmont City areas. Figure below shows the change in water levels in the East St. Louis area during 61 years. The map is based
+on piezometric surface maps for 1900 and 1961. The greatest declines occurred in the five major pumping centers; 50 feet in the Monsanto area, 40 feet in the Wood River area, 20 feet in the Alton area, 15 feet in the National City area, and 10 feet in the Granite City area. Water levels rose more than 5 feet along Chain of Rocks Canal behind the locks of the canal where the stage of surface water in 1961 was above the estimated piezometric surface in 1900. In areas remote from major pumping centers and the Mississippi River, water levels declined an average of about 5 feet. Water levels have not changed appreciably in the Horseshoe Lake area. 
+
 * Group Members:
 1. Mohammed Alshehri (msa10)
 2. Firas Rababaa  (rababaa2)
