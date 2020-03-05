@@ -4,4 +4,4 @@ Bruin, J., & Smith, H. F. (1953). _Preliminary Investigation of Groundwater Reso
   
 Climate-Data.org.  SNOQUALMIE CLIMATE.  Retrieved from https://en.climate-data.org/north-america/united-states-of-america/illinois/sauget-126232/  
   
-What is Superfund? (2018, November 30). Retrieved from https://www.epa.gov/superfund/what-superfund
+United States Environmental Protection Agency (2018). _What is Superfund?_. Retrieved from https://www.epa.gov/superfund/what-superfund
