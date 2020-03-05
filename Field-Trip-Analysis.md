@@ -1,4 +1,0 @@
-
-
-## Water Level Fluctuation
-Prior to the settlement of the East St. Louis area, the water table was very near the surface and shallow lakes, ponds, swamps, and poorly drained areas were widespread. Development of the East St. Louis area led to the construction of levees and drainage ditches and subsequent changes in ground-water levels. Bruin and Smith (1953) estimated that these developments caused lowering of ground-water levels by 2 to 12 feet. In addition, industrial and urban expansion and the subsequent use of large quantities of ground water has lowered water levels appreciably in the Alton, Wood River, Granite City, National City, East St. Louis, and Monsanto areas. Lowering of water levels caused by large withdrawals of ground water has also been experienced in the Poag, Caseyville, Glen Carbon, Troy, and Fairmont City areas. 
