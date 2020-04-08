@@ -27,7 +27,7 @@ Pumpage data on 544 wells from 1981 to 2019 in the East St. Louis area was provi
  1. "101": number-nan-number
  2. "1001": number-nan-nan-number
  3. "10001": number-nan-nan-nan-number
- 4. "110": case 4: number-number-nan  
+ 4. "110": number-number-nan  
 There are 679 new records added to the pumpage data.
 * Remove extreme outliers: no extreme outliers were found in our data.
 * Plot the original data against the "model ready" data. 3 wells are picked up, and the plots are shown below.
