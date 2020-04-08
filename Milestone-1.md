@@ -18,3 +18,21 @@ The Jacob Straight Line Method indicates that:
 ![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/class_example/yiquan/aqtest/plots/Olin%204.png?raw=true)
 * for Olin 5, pumpage is 602 gpm, distance from the pumped well is 1010 ft,, T is 93160.0 ft<sup>2</sup>/d and S is 0.00174.  
 ![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/class_example/yiquan/aqtest/plots/Olin%205.png?raw=true)
+  
+
+# Well pumpage data pretreatment
+Pumpage data on 544 wells from 1981 to 2019 in the East St. Louis area was provided. Before building a groundwater model, it is essential to clean and preparing data. The following things are done to the raw data:
+* Zeros in the raw data were replaced with Null. After that, 207 wells reporting no data were dropped. 
+* Linear value interpolation and extrapolation. To understand this method better, "0" refers to a null cell, while "1" refers to a non-null cell. 4 cases are considered here:
+ 1. "101": number-nan-number
+ 2. "1001": number-nan-nan-number
+ 3. "10001": number-nan-nan-nan-number
+ 4. "110": case 4: number-number-nan  
+There are 679 new records added to the pumpage data.
+* Remove extreme outliers: no extreme outliers were found in our data.
+* Plot the original data against the "model ready" data. 3 wells are picked up, and the plots are shown below.
+* Select two years that we plan to build a model. We counted the number of records available for each year from 1981 to 2019. The result shows that the year 1986 and 2013 are the best choices for the model.   
+  
+![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/class_example/yiquan/pumping/plots/well1.png?raw=true)  
+![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/class_example/yiquan/pumping/plots/well2.png?raw=true)  
+![](https://github.com/Firas-95/GEO572-Project-E.St.Louis/blob/class_example/yiquan/pumping/plots/well3.png?raw=true)
