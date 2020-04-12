@@ -8,6 +8,18 @@ As a result, a map was created to show the transects locations and the coordinat
 
 ![trnsct](https://user-images.githubusercontent.com/60366745/79062354-66673a80-7c5f-11ea-9d88-ee8b38d24703.jpg)
 
+![image](https://user-images.githubusercontent.com/60366745/79062397-a9c1a900-7c5f-11ea-9ead-4c9f738f50ea.png)
+
+![image](https://user-images.githubusercontent.com/60366745/79062403-b34b1100-7c5f-11ea-858c-58bb70dadbea.png)
+
+![image](https://user-images.githubusercontent.com/60366745/79062404-b7772e80-7c5f-11ea-83b3-993ceb2a9759.png)
+
+![image](https://user-images.githubusercontent.com/60366745/79062407-bc3be280-7c5f-11ea-825b-ba94701b3311.png)
+
+![image](https://user-images.githubusercontent.com/60366745/79062412-c362f080-7c5f-11ea-9971-8d78d1a4d41f.png)
+
+![image](https://user-images.githubusercontent.com/60366745/79062417-c6f67780-7c5f-11ea-94e1-32a600469af2.png)
+
 # Aquifer Test
 ## Introduction
 Aquifer test is used to determine hydraulic properties, including transmissivity (T) and storativity (S). Either Theis solution fitting method or Jacob Straight Line method can be applied to this analysis. However, after trying the Theis solution fitting method to fit the Theis solution directly to the data, it turns out that a proper fitting line can not be found. Only the Jacob Straight Line method is appropriate for this aquifer test.  
