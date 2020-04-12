@@ -3,6 +3,7 @@ Part of preparing the data for the numeric model will include geologic material 
 1. Fine-grained upper layer,
 2. coarse-grained middle layer, 
 3. and very coarse-grained lower layer.  
+As a result, a map was created to show the transects locations and the coordinates of each well used in the transect. In addition, the geologic material cross section at each transect was plotted using Python as follow: 
 
 # Aquifer Test
 ## Introduction
