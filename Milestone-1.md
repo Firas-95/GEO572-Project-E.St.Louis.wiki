@@ -14,7 +14,6 @@ As a result, a map was created to show the transects locations and the coordinat
 
 ![image](https://user-images.githubusercontent.com/60366745/79062404-b7772e80-7c5f-11ea-83b3-993ceb2a9759.png)
 
-![image](https://user-images.githubusercontent.com/60366745/79062407-bc3be280-7c5f-11ea-825b-ba94701b3311.png)
 
 ![image](https://user-images.githubusercontent.com/60366745/79062412-c362f080-7c5f-11ea-9971-8d78d1a4d41f.png)
 
