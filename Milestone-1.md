@@ -1,3 +1,9 @@
+# Geologic Material Cross-Sections
+Part of preparing the data for the numeric model will include geologic material cross-section. Therefore, cross sections were obtained by taking 6 transects, 3 transects run north-south and 3 transects run west-east. However, well locations and geological features were obtained from ILWATER, with geologic material classified into 3 main categories including:
+1. Fine-grained upper layer,
+2. coarse-grained middle layer, 
+3. and very coarse-grained lower layer.  
+
 # Aquifer Test
 ## Introduction
 Aquifer test is used to determine hydraulic properties, including transmissivity (T) and storativity (S). Either Theis solution fitting method or Jacob Straight Line method can be applied to this analysis. However, after trying the Theis solution fitting method to fit the Theis solution directly to the data, it turns out that a proper fitting line can not be found. Only the Jacob Straight Line method is appropriate for this aquifer test.  
