@@ -4,6 +4,8 @@ Bruin, J., & Smith, H. F. (1953). _Preliminary Investigation of Groundwater Reso
   
 Climate-Data.org.  SNOQUALMIE CLIMATE.  Retrieved from https://en.climate-data.org/north-america/united-states-of-america/illinois/sauget-126232/  
   
+GSI and URS. 2014. _2014 Periodic Technical Review of Long-Term Monitoring Program, Solutia Inc., W.G. Krummrich Facility, Sauget, Illinois._ Prepared for SOLUTIA Inc., by GSI Environmental Inc., Houston, TX, and URS Corporation, St. Louis, MO. January. 
+  
 KLINGNER & ASSOCIATES (2020). _IDOT District 8 – Deep Well & Pump Station Analysis_. Retrieved from https://www.klingner.com/project/idot-district-8-region-5-deep-well-pump-station-analysis/
 
 Schicht, R. J. (1965)._Ground-water development in East St. Louis area, Illinois_. Illinois State Water Survey. Retrieved from https://www.ideals.illinois.edu/bitstream/handle/2142/101993/ISWSRI-51.pdf?sequence=1
